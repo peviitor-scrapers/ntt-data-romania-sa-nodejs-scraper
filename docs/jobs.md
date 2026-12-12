@@ -10,11 +10,23 @@
 | Location | JUD. CLUJ, MUN. CLUJ-NAPOCA, STR. CONSTANŢA, NR.19-21 |
 | Website | [https://ro.nttdata.com](https://ro.nttdata.com) |
 | Careers | [https://ro.nttdata.com/career](https://ro.nttdata.com/career) |
-| Last Scraped | 2026-12-11 |
+| Last Scraped | 2026-12-12 |
 
 ## Current Job Listings (108)
 
-_Generated: 2026-12-11T23:01:37.886Z_
+_Generated: 2026-12-12T21:47:01.975Z_
+
+### System Engineer
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Engineer/1448170033/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Engineer/1448170033/)
+- **Location:** România
+- **Status:** scraped
+
+### Validation Test Engineer - Automotive-based in Craiova
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-Validation-Test-Engineer-Automotive-based-in-Craiova/1448165733/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-Validation-Test-Engineer-Automotive-based-in-Craiova/1448165733/)
+- **Location:** România
+- **Status:** scraped
 
 ### FullStack .NET Developer
 
@@ -28,21 +40,15 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Full-Stack AI Engineer (React & Go)
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-AI-Engineer-%28React-&-Go%29/1447493833/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-AI-Engineer-%28React-&-Go%29/1447493833/)
-- **Location:** România
-- **Status:** scraped
-
-### SAP Basis Administrator
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-Basis-Administrator/1441091633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-Basis-Administrator/1441091633/)
-- **Location:** România
-- **Status:** scraped
-
 ### Data Architect
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Architect/1437261033/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Architect/1437261033/)
+- **Location:** România
+- **Status:** scraped
+
+### Senior Full-Stack AI Engineer (React & Go)
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-AI-Engineer-%28React-&-Go%29/1447493833/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-AI-Engineer-%28React-&-Go%29/1447493833/)
 - **Location:** România
 - **Status:** scraped
 
@@ -52,15 +58,15 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Full Stack with Spring and Angular
+### SAP Basis Administrator
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Full-Stack-with-Spring-and-Angular/1465423733/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Full-Stack-with-Spring-and-Angular/1465423733/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-Basis-Administrator/1441091633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-Basis-Administrator/1441091633/)
 - **Location:** România
 - **Status:** scraped
 
-### MCP Integration Engineer
+### Full Stack with Spring and Angular
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-MCP-Integration-Engineer/1447168533/](https://careers.nttdata.ro/nttdataromania/job/Cluj-MCP-Integration-Engineer/1447168533/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Full-Stack-with-Spring-and-Angular/1465423733/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Full-Stack-with-Spring-and-Angular/1465423733/)
 - **Location:** România
 - **Status:** scraped
 
@@ -76,15 +82,21 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Backend Software Engineer with Kotlin
+### MCP Integration Engineer
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Backend-Software-Engineer-with-Kotlin/1436745533/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Backend-Software-Engineer-with-Kotlin/1436745533/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-MCP-Integration-Engineer/1447168533/](https://careers.nttdata.ro/nttdataromania/job/Cluj-MCP-Integration-Engineer/1447168533/)
 - **Location:** România
 - **Status:** scraped
 
 ### SAP Project Manager
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-SAP-Project-Manager/1445597733/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-SAP-Project-Manager/1445597733/)
+- **Location:** România
+- **Status:** scraped
+
+### Senior Backend Software Engineer with Kotlin
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Backend-Software-Engineer-with-Kotlin/1436745533/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Backend-Software-Engineer-with-Kotlin/1436745533/)
 - **Location:** România
 - **Status:** scraped
 
@@ -106,15 +118,33 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
+### Java Team Leader
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Java-Team-Leader/1464647533/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Java-Team-Leader/1464647533/)
+- **Location:** România
+- **Status:** scraped
+
 ### Senior Mechanical Design Engineer
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-Mechanical-Design-Engineer/1464642333/](https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-Mechanical-Design-Engineer/1464642333/)
 - **Location:** România
 - **Status:** scraped
 
-### Java Team Leader
+### Data engineer (PL/SQL)
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Java-Team-Leader/1464647533/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Java-Team-Leader/1464647533/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Data-engineer-%28PLSQL%29/1455628433/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Data-engineer-%28PLSQL%29/1455628433/)
+- **Location:** România
+- **Status:** scraped
+
+### Database Engineer (PostgreSQL & BigQuery)
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Database-Engineer-%28PostgreSQL-&-BigQuery%29/1455588733/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Database-Engineer-%28PostgreSQL-&-BigQuery%29/1455588733/)
+- **Location:** România
+- **Status:** scraped
+
+### Senior Generative AI / AI Solution Architect
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Generative-AI-AI-Solution-Architect/1455704633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Generative-AI-AI-Solution-Architect/1455704633/)
 - **Location:** România
 - **Status:** scraped
 
@@ -130,27 +160,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Generative AI / AI Solution Architect
+### Business Analyst (Middle level)
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Generative-AI-AI-Solution-Architect/1455704633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Generative-AI-AI-Solution-Architect/1455704633/)
-- **Location:** România
-- **Status:** scraped
-
-### Database Engineer (PostgreSQL & BigQuery)
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Database-Engineer-%28PostgreSQL-&-BigQuery%29/1455588733/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Database-Engineer-%28PostgreSQL-&-BigQuery%29/1455588733/)
-- **Location:** România
-- **Status:** scraped
-
-### Data engineer (PL/SQL)
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Data-engineer-%28PLSQL%29/1455628433/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Data-engineer-%28PLSQL%29/1455628433/)
-- **Location:** România
-- **Status:** scraped
-
-### Senior Java Backend Engineer | Microservices & AWS
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Java-Backend-Engineer-Microservices-&-AWS/1464144933/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Java-Backend-Engineer-Microservices-&-AWS/1464144933/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Business-Analyst-%28Middle-level%29/1464158333/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Business-Analyst-%28Middle-level%29/1464158333/)
 - **Location:** România
 - **Status:** scraped
 
@@ -166,9 +178,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** Brasov
 - **Status:** scraped
 
-### Business Analyst (Middle level)
+### Senior Java Backend Engineer | Microservices & AWS
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Business-Analyst-%28Middle-level%29/1464158333/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Business-Analyst-%28Middle-level%29/1464158333/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Java-Backend-Engineer-Microservices-&-AWS/1464144933/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Java-Backend-Engineer-Microservices-&-AWS/1464144933/)
 - **Location:** România
 - **Status:** scraped
 
@@ -178,27 +190,27 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Data Engineer (BQ, AVP)
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-%28BQ%2C-AVP%29/1463720733/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-%28BQ%2C-AVP%29/1463720733/)
-- **Location:** România
-- **Status:** scraped
-
 ### Senior Full-Stack Engineer - AI Products
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-Engineer-AI-Products/1463866933/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-Engineer-AI-Products/1463866933/)
 - **Location:** România
 - **Status:** scraped
 
-### Backend Engineer (Spring Security)
+### Senior Data Engineer (BQ, AVP)
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Backend-Engineer-%28Spring-Security%29/1455114933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Backend-Engineer-%28Spring-Security%29/1455114933/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-%28BQ%2C-AVP%29/1463720733/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-%28BQ%2C-AVP%29/1463720733/)
 - **Location:** România
 - **Status:** scraped
 
 ### SAP S/4HANA EWM Developer
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-S4HANA-EWM-Developer/1455247433/](https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-S4HANA-EWM-Developer/1455247433/)
+- **Location:** România
+- **Status:** scraped
+
+### Backend Engineer (Spring Security)
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Backend-Engineer-%28Spring-Security%29/1455114933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Backend-Engineer-%28Spring-Security%29/1455114933/)
 - **Location:** România
 - **Status:** scraped
 
@@ -250,9 +262,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### FlowX.AI Engineer
+### Senior Full Stack Developer
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-FlowX_AI-Engineer/1462994433/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-FlowX_AI-Engineer/1462994433/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-Developer/1463019733/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-Developer/1463019733/)
 - **Location:** România
 - **Status:** scraped
 
@@ -268,15 +280,15 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior AI Engineer
+### FlowX.AI Engineer
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-AI-Engineer/1463018133/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-AI-Engineer/1463018133/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-FlowX_AI-Engineer/1462994433/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-FlowX_AI-Engineer/1462994433/)
 - **Location:** România
 - **Status:** scraped
 
-### Senior Full Stack Developer
+### Senior AI Engineer
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-Developer/1463019733/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-Full-Stack-Developer/1463019733/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-AI-Engineer/1463018133/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Senior-AI-Engineer/1463018133/)
 - **Location:** România
 - **Status:** scraped
 
@@ -292,12 +304,6 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### AI Engineer/Agentic Workflow Platform
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-AI-EngineerAgentic-Workflow-Platform/1444392633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-AI-EngineerAgentic-Workflow-Platform/1444392633/)
-- **Location:** România
-- **Status:** scraped
-
 ### Senior Full-Stack Engineer
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Full-Stack-Engineer/1403365633/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Full-Stack-Engineer/1403365633/)
@@ -307,6 +313,12 @@ _Generated: 2026-12-11T23:01:37.886Z_
 ### Product Owner
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Product-Owner/1453737633/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Product-Owner/1453737633/)
+- **Location:** România
+- **Status:** scraped
+
+### AI Engineer/Agentic Workflow Platform
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-AI-EngineerAgentic-Workflow-Platform/1444392633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-AI-EngineerAgentic-Workflow-Platform/1444392633/)
 - **Location:** România
 - **Status:** scraped
 
@@ -328,9 +340,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Data Engineer with BigQuery
+### Lead Integration Architect - SAP SuccessFactors & SAP BTP
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-with-BigQuery/1443846933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-with-BigQuery/1443846933/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Lead-Integration-Architect-SAP-SuccessFactors-&-SAP-BTP/1453168433/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Lead-Integration-Architect-SAP-SuccessFactors-&-SAP-BTP/1453168433/)
 - **Location:** România
 - **Status:** scraped
 
@@ -340,21 +352,21 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior Security Architect
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-Security-Architect/1453168033/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-Security-Architect/1453168033/)
-- **Location:** România
-- **Status:** scraped
-
 ### SAP Technical Service Manager with German
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-Technical-Service-Manager-with-German/1453167633/](https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-Technical-Service-Manager-with-German/1453167633/)
 - **Location:** România
 - **Status:** scraped
 
-### Lead Integration Architect - SAP SuccessFactors & SAP BTP
+### Senior Security Architect
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Lead-Integration-Architect-SAP-SuccessFactors-&-SAP-BTP/1453168433/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Lead-Integration-Architect-SAP-SuccessFactors-&-SAP-BTP/1453168433/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-Security-Architect/1453168033/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-Security-Architect/1453168033/)
+- **Location:** România
+- **Status:** scraped
+
+### Senior Data Engineer with BigQuery
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-with-BigQuery/1443846933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Data-Engineer-with-BigQuery/1443846933/)
 - **Location:** România
 - **Status:** scraped
 
@@ -376,9 +388,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### SAP S/4HANA Transportation Management Developer
+### Senior S/4HANA ABAP Cloud Developer
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-S4HANA-Transportation-Management-Developer/1452686633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-S4HANA-Transportation-Management-Developer/1452686633/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-S4HANA-ABAP-Cloud-Developer/1452684733/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-S4HANA-ABAP-Cloud-Developer/1452684733/)
 - **Location:** România
 - **Status:** scraped
 
@@ -388,9 +400,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior S/4HANA ABAP Cloud Developer
+### SAP S/4HANA Transportation Management Developer
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-S4HANA-ABAP-Cloud-Developer/1452684733/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-S4HANA-ABAP-Cloud-Developer/1452684733/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-S4HANA-Transportation-Management-Developer/1452686633/](https://careers.nttdata.ro/nttdataromania/job/Cluj-SAP-S4HANA-Transportation-Management-Developer/1452686633/)
 - **Location:** România
 - **Status:** scraped
 
@@ -418,9 +430,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Java Backend Engineer (Java, Cloud, AI)
+### Senior SAP SAP HCM Integration Consultant
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Java-Backend-Engineer-%28Java%2C-Cloud%2C-AI%29/1460924133/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Java-Backend-Engineer-%28Java%2C-Cloud%2C-AI%29/1460924133/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-SAP-SAP-HCM-Integration-Consultant/1461143333/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-SAP-SAP-HCM-Integration-Consultant/1461143333/)
 - **Location:** România
 - **Status:** scraped
 
@@ -430,9 +442,9 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Senior SAP SAP HCM Integration Consultant
+### Java Backend Engineer (Java, Cloud, AI)
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-SAP-SAP-HCM-Integration-Consultant/1461143333/](https://careers.nttdata.ro/nttdataromania/job/Brasov-Senior-SAP-SAP-HCM-Integration-Consultant/1461143333/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Java-Backend-Engineer-%28Java%2C-Cloud%2C-AI%29/1460924133/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Java-Backend-Engineer-%28Java%2C-Cloud%2C-AI%29/1460924133/)
 - **Location:** România
 - **Status:** scraped
 
@@ -448,18 +460,6 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### GenAI & LLM Ops Architect
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-GenAI-&-LLM-Ops-Architect/1460590633/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-GenAI-&-LLM-Ops-Architect/1460590633/)
-- **Location:** România
-- **Status:** scraped
-
-### AI Platform Architect
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-AI-Platform-Architect/1460589933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-AI-Platform-Architect/1460589933/)
-- **Location:** România
-- **Status:** scraped
-
 ### Senior Azure AI Engineer
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Azure-AI-Engineer/1460592633/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Senior-Azure-AI-Engineer/1460592633/)
@@ -469,6 +469,18 @@ _Generated: 2026-12-11T23:01:37.886Z_
 ### Sovereign AI Arhitect
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Sovereign-AI-Arhitect/1460603933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Sovereign-AI-Arhitect/1460603933/)
+- **Location:** România
+- **Status:** scraped
+
+### GenAI & LLM Ops Architect
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-GenAI-&-LLM-Ops-Architect/1460590633/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-GenAI-&-LLM-Ops-Architect/1460590633/)
+- **Location:** România
+- **Status:** scraped
+
+### AI Platform Architect
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-AI-Platform-Architect/1460589933/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-AI-Platform-Architect/1460589933/)
 - **Location:** România
 - **Status:** scraped
 
@@ -484,6 +496,12 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
+### Threat Analyst
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Sibiu-Threat-Analyst/1431515333/](https://careers.nttdata.ro/nttdataromania/job/Sibiu-Threat-Analyst/1431515333/)
+- **Location:** România
+- **Status:** scraped
+
 ### SAP Data Migration Lead/Architect
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-Data-Migration-LeadArchitect/1420870033/](https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-Data-Migration-LeadArchitect/1420870033/)
@@ -493,12 +511,6 @@ _Generated: 2026-12-11T23:01:37.886Z_
 ### Reporting  & Analytics Solution Architect
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Reporting-&-Analytics-Solution-Architect/1431566733/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Reporting-&-Analytics-Solution-Architect/1431566733/)
-- **Location:** România
-- **Status:** scraped
-
-### Threat Analyst
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Sibiu-Threat-Analyst/1431515333/](https://careers.nttdata.ro/nttdataromania/job/Sibiu-Threat-Analyst/1431515333/)
 - **Location:** România
 - **Status:** scraped
 
@@ -514,15 +526,15 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Test Lead
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Test-Lead/1450132033/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Test-Lead/1450132033/)
-- **Location:** România
-- **Status:** scraped
-
 ### Senior System Engineer
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-System-Engineer/1429766233/](https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-System-Engineer/1429766233/)
+- **Location:** România
+- **Status:** scraped
+
+### Test Lead
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Test-Lead/1450132033/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Test-Lead/1450132033/)
 - **Location:** România
 - **Status:** scraped
 
@@ -574,18 +586,6 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Data Scientist - AI Evaluation and Responsible AI
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-AI-Evaluation-and-Responsible-AI/1457961433/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-AI-Evaluation-and-Responsible-AI/1457961433/)
-- **Location:** România
-- **Status:** scraped
-
-### Copilot Studio Developer (Azure & AI)
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Copilot-Studio-Developer-%28Azure-&-AI%29/1457976833/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Copilot-Studio-Developer-%28Azure-&-AI%29/1457976833/)
-- **Location:** România
-- **Status:** scraped
-
 ### Strategic Enterprise Service Architect
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Strategic-Enterprise-Service-Architect/1457972933/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Strategic-Enterprise-Service-Architect/1457972933/)
@@ -598,33 +598,15 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Data Scientist - Predictive Analytics and Reliability
+### Copilot Studio Developer (Azure & AI)
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-Predictive-Analytics-and-Reliability/1457799933/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-Predictive-Analytics-and-Reliability/1457799933/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Copilot-Studio-Developer-%28Azure-&-AI%29/1457976833/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Copilot-Studio-Developer-%28Azure-&-AI%29/1457976833/)
 - **Location:** România
 - **Status:** scraped
 
-### Senior Customer Project Manager - Automotive
+### Data Scientist - AI Evaluation and Responsible AI
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-Customer-Project-Manager-Automotive/1457673233/](https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-Customer-Project-Manager-Automotive/1457673233/)
-- **Location:** România
-- **Status:** scraped
-
-### SAP SuccesFactors Data Migration Lead
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-SuccesFactors-Data-Migration-Lead/1457689533/](https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-SuccesFactors-Data-Migration-Lead/1457689533/)
-- **Location:** România
-- **Status:** scraped
-
-### System Integration Test Engineer - Automotive-based in Craiova
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Integration-Test-Engineer-Automotive-based-in-Craiova/1457512233/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Integration-Test-Engineer-Automotive-based-in-Craiova/1457512233/)
-- **Location:** România
-- **Status:** scraped
-
-### Sample Test Engineer-Automotive based in Craiova
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-Sample-Test-Engineer-Automotive-based-in-Craiova/1457506033/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-Sample-Test-Engineer-Automotive-based-in-Craiova/1457506033/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-AI-Evaluation-and-Responsible-AI/1457961433/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-AI-Evaluation-and-Responsible-AI/1457961433/)
 - **Location:** România
 - **Status:** scraped
 
@@ -634,15 +616,39 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
+### Sample Test Engineer-Automotive based in Craiova
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-Sample-Test-Engineer-Automotive-based-in-Craiova/1457506033/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-Sample-Test-Engineer-Automotive-based-in-Craiova/1457506033/)
+- **Location:** România
+- **Status:** scraped
+
+### Data Scientist - Predictive Analytics and Reliability
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-Predictive-Analytics-and-Reliability/1457799933/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-Predictive-Analytics-and-Reliability/1457799933/)
+- **Location:** România
+- **Status:** scraped
+
 ### Data Scientist - Optimization and Decision Intelligence
 
 - **URL:** [https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-Optimization-and-Decision-Intelligence/1457801733/](https://careers.nttdata.ro/nttdataromania/job/Cluj-Data-Scientist-Optimization-and-Decision-Intelligence/1457801733/)
 - **Location:** România
 - **Status:** scraped
 
-### Requirements Engineer (Sparta)
+### SAP SuccesFactors Data Migration Lead
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Requirements-Engineer-%28Sparta%29/1428407533/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Requirements-Engineer-%28Sparta%29/1428407533/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-SuccesFactors-Data-Migration-Lead/1457689533/](https://careers.nttdata.ro/nttdataromania/job/Brasov-SAP-SuccesFactors-Data-Migration-Lead/1457689533/)
+- **Location:** România
+- **Status:** scraped
+
+### Senior Customer Project Manager - Automotive
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-Customer-Project-Manager-Automotive/1457673233/](https://careers.nttdata.ro/nttdataromania/job/Sibiu-Senior-Customer-Project-Manager-Automotive/1457673233/)
+- **Location:** România
+- **Status:** scraped
+
+### System Integration Test Engineer - Automotive-based in Craiova
+
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Integration-Test-Engineer-Automotive-based-in-Craiova/1457512233/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Integration-Test-Engineer-Automotive-based-in-Craiova/1457512233/)
 - **Location:** România
 - **Status:** scraped
 
@@ -652,14 +658,8 @@ _Generated: 2026-12-11T23:01:37.886Z_
 - **Location:** România
 - **Status:** scraped
 
-### Validation Test Engineer - Automotive-based in Craiova
+### Requirements Engineer (Sparta)
 
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-Validation-Test-Engineer-Automotive-based-in-Craiova/1448165733/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-Validation-Test-Engineer-Automotive-based-in-Craiova/1448165733/)
-- **Location:** România
-- **Status:** scraped
-
-### System Engineer
-
-- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Engineer/1448170033/](https://careers.nttdata.ro/nttdataromania/job/Timisoara-System-Engineer/1448170033/)
+- **URL:** [https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Requirements-Engineer-%28Sparta%29/1428407533/](https://careers.nttdata.ro/nttdataromania/job/Bucuresti-Requirements-Engineer-%28Sparta%29/1428407533/)
 - **Location:** România
 - **Status:** scraped
